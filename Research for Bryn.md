@@ -9,12 +9,13 @@ Interview the person you're designing for. List results in weighted system with 
 
 ## Define hierarchy of needs/wants?
 
-* Registration
-* Canvas
-* Account access
+* Organization of widgets, each section placed on a grid
+* Eaglenet and Canvas access
+* Visual Design improvement, visual hierarchy
 
 ## What features solve these problems?
 
 * Registration --> Simplicity. No dropdowns
-* Canvas --> Mail system is terrible
-* Account --> True single system
+* Interactive Graphic (refer to front homepage of EWUPortal)
+* Perfect visual design --> neutral colors, bright/vibrant accents
+* Customizable pages --> able to move widgets around if need be
