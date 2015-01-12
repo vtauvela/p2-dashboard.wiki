@@ -1,4 +1,4 @@
-### Interview the person you're designing for. List results in weighted system with nested lists.
+Interview the person you're designing for. List results in weighted system with nested lists.
 
 ## What are their problems? (With the EWUPortal)
 
